@@ -15,9 +15,9 @@ In order to follow this guide, you will need to be comfortable working in your O
 2. Use `npm init` to set up your project.
 
 3. Install `gnosis.js` into your project as a dependency using:
-
+```
     npm install --save @gnosis.pm/gnosisjs
-
+```
 Be sure to issue this command with the exact spelling.
 
 This command installs the Gnosis JavaScript library and its dependencies into the `node_modules` directory. The `@gnosis.pm/gnosisjs` package contains the ES6 source of the library in `src` which can also be found on the [repository](https://github.com/gnosis/gnosis.js), compiled versions of the modules which can be run on Node.js as well as webpacked standalone `gnosis[.min].js` files ready for use by web clients in the `dist` directory, and API documentation in `doc` directory.
